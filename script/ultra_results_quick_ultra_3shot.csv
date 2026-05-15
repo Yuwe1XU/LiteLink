@@ -1,0 +1,2 @@
+dataset,mode,mr,mrr,hits@1,hits@3,hits@10,hits@10_50,dataset,evaltype,mode,k_shot,llm_model,prompt,enttype,version
+MedIngram:100,calib_1,15165.14453125,0.0029359995387494564,0.0005000000237487257,0.002500000176951289,0.006500000134110451,0.6038311123847961,MedIngram:100,test,calib_1,3shot,noprompt,noprompt,noprompt,v1

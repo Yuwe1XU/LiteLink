@@ -1,0 +1,4496 @@
+{
+  "bioarx::HumGenHumGen:Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::2157"
+      ],
+      "tail_name": [
+        "Gene::2157"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2157"
+      ],
+      "tail_name": [
+        "Gene::5264"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2157"
+      ],
+      "tail_name": [
+        "Gene::2158"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2157"
+      ],
+      "tail_name": [
+        "Gene::3309"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2157"
+      ],
+      "tail_name": [
+        "Gene::28912"
+      ]
+    }
+  ],
+  "bioarx::VirGenHumGen:Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::NVA0"
+      ],
+      "tail_name": [
+        "Gene::2885"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::NVA0"
+      ],
+      "tail_name": [
+        "Gene::5478"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::NVA4"
+      ],
+      "tail_name": [
+        "Gene::1832"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::NVA4"
+      ],
+      "tail_name": [
+        "Gene::5351"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::NVA4"
+      ],
+      "tail_name": [
+        "Gene::2885"
+      ]
+    }
+  ],
+  "bioarx::DrugVirGen:Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::DB02573"
+      ],
+      "tail_name": [
+        "Gene::NVA376"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB05105"
+      ],
+      "tail_name": [
+        "Gene::NVA193"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB05105"
+      ],
+      "tail_name": [
+        "Gene::NVA345"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00244"
+      ],
+      "tail_name": [
+        "Gene::NVA298"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00684"
+      ],
+      "tail_name": [
+        "Gene::NVA175"
+      ]
+    }
+  ],
+  "bioarx::DrugHumGen:Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::DB02573"
+      ],
+      "tail_name": [
+        "Gene::6035"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::molport:MolPort-003-808-703"
+      ],
+      "tail_name": [
+        "Gene::1814"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::molport:MolPort-003-808-703"
+      ],
+      "tail_name": [
+        "Gene::1813"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::molport:MolPort-003-808-703"
+      ],
+      "tail_name": [
+        "Gene::3269"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB13217"
+      ],
+      "tail_name": [
+        "Gene::11251"
+      ]
+    }
+  ],
+  "bioarx::Covid2_acc_host_gene::Disease:Gene": [
+    {
+      "head_name": [
+        "Disease::SARS-CoV2 E"
+      ],
+      "tail_name": [
+        "Gene::8546"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::SARS-CoV2 E"
+      ],
+      "tail_name": [
+        "Gene::23476"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::SARS-CoV2 E"
+      ],
+      "tail_name": [
+        "Gene::6046"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::SARS-CoV2 E"
+      ],
+      "tail_name": [
+        "Gene::10283"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::SARS-CoV2 E"
+      ],
+      "tail_name": [
+        "Gene::124245"
+      ]
+    }
+  ],
+  "bioarx::Coronavirus_ass_host_gene::Disease:Gene": [
+    {
+      "head_name": [
+        "Disease::MESH:D001351"
+      ],
+      "tail_name": [
+        "Gene::2931"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D001351"
+      ],
+      "tail_name": [
+        "Gene::2932"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D001351"
+      ],
+      "tail_name": [
+        "Gene::26986"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D001351"
+      ],
+      "tail_name": [
+        "Gene::8761"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D001351"
+      ],
+      "tail_name": [
+        "Gene::3178"
+      ]
+    }
+  ],
+  "DGIDB::INHIBITOR::Gene:Compound": [
+    {
+      "head_name": [
+        "Gene::1022"
+      ],
+      "tail_name": [
+        "Compound::DB05969"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5159"
+      ],
+      "tail_name": [
+        "Compound::DB12874"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2475"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL561708"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5296"
+      ],
+      "tail_name": [
+        "Compound::DB11974"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2260"
+      ],
+      "tail_name": [
+        "Compound::DB12147"
+      ]
+    }
+  ],
+  "DGIDB::ANTAGONIST::Gene:Compound": [
+    {
+      "head_name": [
+        "Gene::135"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL72862"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2798"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL179691"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1815"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL1201155"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::59340"
+      ],
+      "tail_name": [
+        "Compound::DB11642"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::147"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL25554"
+      ]
+    }
+  ],
+  "DGIDB::OTHER::Gene:Compound": [
+    {
+      "head_name": [
+        "Gene::348"
+      ],
+      "tail_name": [
+        "Compound::DB00635"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1571"
+      ],
+      "tail_name": [
+        "Compound::DB12007"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1791"
+      ],
+      "tail_name": [
+        "Compound::DB01005"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::495"
+      ],
+      "tail_name": [
+        "Compound::DB00213"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::476"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL3138451"
+      ]
+    }
+  ],
+  "DGIDB::AGONIST::Gene:Compound": [
+    {
+      "head_name": [
+        "Gene::4988"
+      ],
+      "tail_name": [
+        "Compound::DB00708"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3350"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL313714"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5732"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL239226"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::4543"
+      ],
+      "tail_name": [
+        "Compound::DB00980"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::367"
+      ],
+      "tail_name": [
+        "Compound::DB13946"
+      ]
+    }
+  ],
+  "DGIDB::BINDER::Gene:Compound": [
+    {
+      "head_name": [
+        "Gene::10280"
+      ],
+      "tail_name": [
+        "Compound::DB04272"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2642"
+      ],
+      "tail_name": [
+        "Compound::DB00040"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2908"
+      ],
+      "tail_name": [
+        "Compound::DB14596"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::941"
+      ],
+      "tail_name": [
+        "Compound::DB01281"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2348"
+      ],
+      "tail_name": [
+        "Compound::DB00158"
+      ]
+    }
+  ],
+  "DGIDB::MODULATOR::Gene:Compound": [
+    {
+      "head_name": [
+        "Gene::778"
+      ],
+      "tail_name": [
+        "Compound::DB12105"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::8911"
+      ],
+      "tail_name": [
+        "Compound::DB00230"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::367"
+      ],
+      "tail_name": [
+        "Compound::DB12078"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5244"
+      ],
+      "tail_name": [
+        "Compound::DB11669"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::846"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL2107572"
+      ]
+    }
+  ],
+  "DGIDB::BLOCKER::Gene:Compound": [
+    {
+      "head_name": [
+        "Gene::11280"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL3545209"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::6329"
+      ],
+      "tail_name": [
+        "Compound::DB14575"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3767"
+      ],
+      "tail_name": [
+        "Compound::DB01067"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::6329"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL1200654"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::6331"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL1201729"
+      ]
+    }
+  ],
+  "DGIDB::CHANNEL BLOCKER::Gene:Compound": [
+    {
+      "head_name": [
+        "Gene::80036"
+      ],
+      "tail_name": [
+        "Compound::DB00784"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1135"
+      ],
+      "tail_name": [
+        "Compound::DB00657"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3761"
+      ],
+      "tail_name": [
+        "Compound::DB03566"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::7226"
+      ],
+      "tail_name": [
+        "Compound::DB02266"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3761"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL62"
+      ]
+    }
+  ],
+  "DGIDB::ANTIBODY::Gene:Compound": [
+    {
+      "head_name": [
+        "Gene::1493"
+      ],
+      "tail_name": [
+        "Compound::DB06186"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5156"
+      ],
+      "tail_name": [
+        "Compound::DB06043"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::4318"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL3833374"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1493"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL2108658"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2583"
+      ],
+      "tail_name": [
+        "Compound::DB09077"
+      ]
+    }
+  ],
+  "DGIDB::POSITIVE ALLOSTERIC MODULATOR::Gene:Compound": [
+    {
+      "head_name": [
+        "Gene::2903"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL1255840"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::55879"
+      ],
+      "tail_name": [
+        "Compound::DB00818"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2558"
+      ],
+      "tail_name": [
+        "Compound::DB00475"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2557"
+      ],
+      "tail_name": [
+        "Compound::DB00801"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2562"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL2096631"
+      ]
+    }
+  ],
+  "DGIDB::ALLOSTERIC MODULATOR::Gene:Compound": [
+    {
+      "head_name": [
+        "Gene::2893"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL1255648"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::207"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL1079175"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2890"
+      ],
+      "tail_name": [
+        "Compound::DB06247"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1139"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL257591"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1137"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL3103988"
+      ]
+    }
+  ],
+  "DGIDB::ACTIVATOR::Gene:Compound": [
+    {
+      "head_name": [
+        "Gene::5581"
+      ],
+      "tail_name": [
+        "Compound::DB00371"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3784"
+      ],
+      "tail_name": [
+        "Compound::DB04552"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3709"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL420806"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::54822"
+      ],
+      "tail_name": [
+        "Compound::DB00743"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2974"
+      ],
+      "tail_name": [
+        "Compound::DB00883"
+      ]
+    }
+  ],
+  "DGIDB::PARTIAL AGONIST::Gene:Compound": [
+    {
+      "head_name": [
+        "Gene::3350"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL1200399"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::4986"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL2062276"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3350"
+      ],
+      "tail_name": [
+        "Compound::DB01238"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3360"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL1516474"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3360"
+      ],
+      "tail_name": [
+        "Compound::CHEMBL2027925"
+      ]
+    }
+  ],
+  "DRUGBANK::x-atc::Compound:Atc": [
+    {
+      "head_name": [
+        "Compound::DB00001"
+      ],
+      "tail_name": [
+        "Atc::B01AE02"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00002"
+      ],
+      "tail_name": [
+        "Atc::L01XC06"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00003"
+      ],
+      "tail_name": [
+        "Atc::R05CB13"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00004"
+      ],
+      "tail_name": [
+        "Atc::L01XX29"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00005"
+      ],
+      "tail_name": [
+        "Atc::L04AB01"
+      ]
+    }
+  ],
+  "DRUGBANK::ddi-interactor-in::Compound:Compound": [
+    {
+      "head_name": [
+        "Compound::DB00001"
+      ],
+      "tail_name": [
+        "Compound::DB06605"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00001"
+      ],
+      "tail_name": [
+        "Compound::DB06695"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00001"
+      ],
+      "tail_name": [
+        "Compound::DB01254"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00001"
+      ],
+      "tail_name": [
+        "Compound::DB01609"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00001"
+      ],
+      "tail_name": [
+        "Compound::DB01586"
+      ]
+    }
+  ],
+  "DRUGBANK::target::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::DB00001"
+      ],
+      "tail_name": [
+        "Gene::2147"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00002"
+      ],
+      "tail_name": [
+        "Gene::1956"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00002"
+      ],
+      "tail_name": [
+        "Gene::2215"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00002"
+      ],
+      "tail_name": [
+        "Gene::715"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00002"
+      ],
+      "tail_name": [
+        "Gene::712"
+      ]
+    }
+  ],
+  "DRUGBANK::enzyme::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::DB00006"
+      ],
+      "tail_name": [
+        "Gene::4353"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00007"
+      ],
+      "tail_name": [
+        "Gene::1576"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00008"
+      ],
+      "tail_name": [
+        "Gene::1544"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00011"
+      ],
+      "tail_name": [
+        "Gene::1544"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00018"
+      ],
+      "tail_name": [
+        "Gene::1544"
+      ]
+    }
+  ],
+  "DRUGBANK::carrier::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::DB00023"
+      ],
+      "tail_name": [
+        "Gene::6906"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00059"
+      ],
+      "tail_name": [
+        "Gene::6906"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00070"
+      ],
+      "tail_name": [
+        "Gene::213"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00132"
+      ],
+      "tail_name": [
+        "Gene::2173"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00136"
+      ],
+      "tail_name": [
+        "Gene::2638"
+      ]
+    }
+  ],
+  "DRUGBANK::treats::Compound:Disease": [
+    {
+      "head_name": [
+        "Compound::DB00003"
+      ],
+      "tail_name": [
+        "Disease::MESH:D003550"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00004"
+      ],
+      "tail_name": [
+        "Disease::MESH:C063419"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00005"
+      ],
+      "tail_name": [
+        "Disease::MESH:D013167"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00005"
+      ],
+      "tail_name": [
+        "Disease::MESH:D006086"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00005"
+      ],
+      "tail_name": [
+        "Disease::MESH:D017497"
+      ]
+    }
+  ],
+  "GNBR::E::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::MESH:C007145"
+      ],
+      "tail_name": [
+        "Gene::12504"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C007145"
+      ],
+      "tail_name": [
+        "Gene::925"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C020972"
+      ],
+      "tail_name": [
+        "Gene::24835"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C020972"
+      ],
+      "tail_name": [
+        "Gene::25716"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C020972"
+      ],
+      "tail_name": [
+        "Gene::3553"
+      ]
+    }
+  ],
+  "GNBR::A+::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::MESH:C007145"
+      ],
+      "tail_name": [
+        "Gene::920"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01775"
+      ],
+      "tail_name": [
+        "Gene::19016"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01775"
+      ],
+      "tail_name": [
+        "Gene::2864"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01775"
+      ],
+      "tail_name": [
+        "Gene::294075"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01775"
+      ],
+      "tail_name": [
+        "Gene::338557"
+      ]
+    }
+  ],
+  "GNBR::N::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::MESH:C020972"
+      ],
+      "tail_name": [
+        "Gene::207"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C020972"
+      ],
+      "tail_name": [
+        "Gene::24599"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C020972"
+      ],
+      "tail_name": [
+        "Gene::309165"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C020972"
+      ],
+      "tail_name": [
+        "Gene::3553"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C020972"
+      ],
+      "tail_name": [
+        "Gene::4790"
+      ]
+    }
+  ],
+  "GNBR::K::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::MESH:C026098"
+      ],
+      "tail_name": [
+        "Gene::4255"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C048599"
+      ],
+      "tail_name": [
+        "Gene::1555"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00441"
+      ],
+      "tail_name": [
+        "Gene::2030"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C065179"
+      ],
+      "tail_name": [
+        "Gene::5300"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C102006"
+      ],
+      "tail_name": [
+        "Gene::280846"
+      ]
+    }
+  ],
+  "GNBR::A-::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::MESH:C048599"
+      ],
+      "tail_name": [
+        "Gene::5468"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C121465"
+      ],
+      "tail_name": [
+        "Gene::108071"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C121465"
+      ],
+      "tail_name": [
+        "Gene::14805"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00125"
+      ],
+      "tail_name": [
+        "Gene::8654"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:22599"
+      ],
+      "tail_name": [
+        "Gene::183"
+      ]
+    }
+  ],
+  "GNBR::E+::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::MESH:C065179"
+      ],
+      "tail_name": [
+        "Gene::4780"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:15356"
+      ],
+      "tail_name": [
+        "Gene::4023"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:15372"
+      ],
+      "tail_name": [
+        "Gene::5743"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:15414"
+      ],
+      "tail_name": [
+        "Gene::6262"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB02515"
+      ],
+      "tail_name": [
+        "Gene::114508"
+      ]
+    }
+  ],
+  "GNBR::B::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::MESH:C065179"
+      ],
+      "tail_name": [
+        "Gene::5293"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C102006"
+      ],
+      "tail_name": [
+        "Gene::47"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:15414"
+      ],
+      "tail_name": [
+        "Gene::17769"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:15414"
+      ],
+      "tail_name": [
+        "Gene::3636"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:15414"
+      ],
+      "tail_name": [
+        "Gene::4524"
+      ]
+    }
+  ],
+  "GNBR::E-::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::MESH:C065179"
+      ],
+      "tail_name": [
+        "Gene::7422"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00495"
+      ],
+      "tail_name": [
+        "Gene::4790"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00945"
+      ],
+      "tail_name": [
+        "Gene::4843"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:15414"
+      ],
+      "tail_name": [
+        "Gene::1571"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:15414"
+      ],
+      "tail_name": [
+        "Gene::4144"
+      ]
+    }
+  ],
+  "GNBR::O::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::MESH:C102006"
+      ],
+      "tail_name": [
+        "Gene::20500"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C102006"
+      ],
+      "tail_name": [
+        "Gene::237831"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C102006"
+      ],
+      "tail_name": [
+        "Gene::284111"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C102006"
+      ],
+      "tail_name": [
+        "Gene::6576"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00945"
+      ],
+      "tail_name": [
+        "Gene::56287"
+      ]
+    }
+  ],
+  "GNBR::Z::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::MESH:C102006"
+      ],
+      "tail_name": [
+        "Gene::48"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C102006"
+      ],
+      "tail_name": [
+        "Gene::855732"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:10983"
+      ],
+      "tail_name": [
+        "Gene::117099"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:15414"
+      ],
+      "tail_name": [
+        "Gene::262"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:15486"
+      ],
+      "tail_name": [
+        "Gene::56922"
+      ]
+    }
+  ],
+  "GNBR::T::Compound:Disease": [
+    {
+      "head_name": [
+        "Compound::MESH:C004656"
+      ],
+      "tail_name": [
+        "Disease::MESH:C537014"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C007145"
+      ],
+      "tail_name": [
+        "Disease::MESH:D009369"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C007145"
+      ],
+      "tail_name": [
+        "Disease::MESH:D015470"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C008514"
+      ],
+      "tail_name": [
+        "Disease::MESH:D001049"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C008514"
+      ],
+      "tail_name": [
+        "Disease::MESH:D004630"
+      ]
+    }
+  ],
+  "GNBR::C::Compound:Disease": [
+    {
+      "head_name": [
+        "Compound::MESH:C004656"
+      ],
+      "tail_name": [
+        "Disease::MESH:D013274"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB14066"
+      ],
+      "tail_name": [
+        "Disease::MESH:D005910"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB06750"
+      ],
+      "tail_name": [
+        "Disease::MESH:D018197"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C036150"
+      ],
+      "tail_name": [
+        "Disease::MESH:D009369"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C052075"
+      ],
+      "tail_name": [
+        "Disease::MESH:D001749"
+      ]
+    }
+  ],
+  "GNBR::Sa::Compound:Disease": [
+    {
+      "head_name": [
+        "Compound::MESH:C020972"
+      ],
+      "tail_name": [
+        "Disease::MESH:D003643"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB04104"
+      ],
+      "tail_name": [
+        "Disease::MESH:D000860"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C026098"
+      ],
+      "tail_name": [
+        "Disease::MESH:D005076"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C048599"
+      ],
+      "tail_name": [
+        "Disease::MESH:D006930"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C048599"
+      ],
+      "tail_name": [
+        "Disease::MESH:D007035"
+      ]
+    }
+  ],
+  "GNBR::Pa::Compound:Disease": [
+    {
+      "head_name": [
+        "Compound::MESH:C020972"
+      ],
+      "tail_name": [
+        "Disease::MESH:D011658"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C020972"
+      ],
+      "tail_name": [
+        "Disease::MESH:D055370"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C020972"
+      ],
+      "tail_name": [
+        "Disease::MESH:D055371"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C020972"
+      ],
+      "tail_name": [
+        "Disease::MESH:D064420"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00441"
+      ],
+      "tail_name": [
+        "Disease::MESH:C567932"
+      ]
+    }
+  ],
+  "GNBR::Mp::Compound:Disease": [
+    {
+      "head_name": [
+        "Compound::MESH:C026098"
+      ],
+      "tail_name": [
+        "Disease::MESH:D003920"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB06750"
+      ],
+      "tail_name": [
+        "Disease::MESH:D001169"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::MESH:C102006"
+      ],
+      "tail_name": [
+        "Disease::MESH:D018805"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:15414"
+      ],
+      "tail_name": [
+        "Disease::MESH:D006973"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:15705"
+      ],
+      "tail_name": [
+        "Disease::MESH:D000592"
+      ]
+    }
+  ],
+  "GNBR::Pr::Compound:Disease": [
+    {
+      "head_name": [
+        "Compound::MESH:C052075"
+      ],
+      "tail_name": [
+        "Disease::MESH:D066126"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00945"
+      ],
+      "tail_name": [
+        "Disease::MESH:D008545"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01775"
+      ],
+      "tail_name": [
+        "Disease::MESH:C537880"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01775"
+      ],
+      "tail_name": [
+        "Disease::MESH:C566236"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB14546"
+      ],
+      "tail_name": [
+        "Disease::MESH:D007153"
+      ]
+    }
+  ],
+  "GNBR::J::Compound:Disease": [
+    {
+      "head_name": [
+        "Compound::MESH:C102006"
+      ],
+      "tail_name": [
+        "Disease::MESH:D004827"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00945"
+      ],
+      "tail_name": [
+        "Disease::MESH:D054092"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB02285"
+      ],
+      "tail_name": [
+        "Disease::MESH:D030342"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEBI:15889"
+      ],
+      "tail_name": [
+        "Disease::MESH:C536030"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01775"
+      ],
+      "tail_name": [
+        "Disease::MESH:D005315"
+      ]
+    }
+  ],
+  "GNBR::L::Gene:Disease": [
+    {
+      "head_name": [
+        "Gene::1"
+      ],
+      "tail_name": [
+        "Disease::MESH:D005909"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Disease::MESH:D002294"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Disease::MESH:D004194"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Disease::MESH:D005910"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Disease::MESH:D008223"
+      ]
+    }
+  ],
+  "GNBR::U::Gene:Disease": [
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Disease::MESH:C562839"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100006589"
+      ],
+      "tail_name": [
+        "Disease::MESH:D009369"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100006589;386951"
+      ],
+      "tail_name": [
+        "Disease::MESH:D005910"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100008658"
+      ],
+      "tail_name": [
+        "Disease::MESH:D012608"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100008899"
+      ],
+      "tail_name": [
+        "Disease::MESH:D012173"
+      ]
+    }
+  ],
+  "GNBR::Y::Gene:Disease": [
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Disease::MESH:D001172"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Disease::MESH:D001932"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Disease::MESH:D004409"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Disease::MESH:D006331"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Disease::MESH:D010190"
+      ]
+    }
+  ],
+  "GNBR::J::Gene:Disease": [
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Disease::MESH:D003110"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Disease::MESH:D015179"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Disease::MESH:D064420"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Disease::MESH:D000860"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Disease::MESH:D001249"
+      ]
+    }
+  ],
+  "GNBR::Te::Gene:Disease": [
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Disease::MESH:C531816"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Disease::MESH:D007249"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Disease::MESH:D009182"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Disease::MESH:D009362"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Disease::MESH:D012559"
+      ]
+    }
+  ],
+  "GNBR::Md::Gene:Disease": [
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Disease::MESH:D013274"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Disease::MESH:D029502"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100008833"
+      ],
+      "tail_name": [
+        "Disease::MESH:D007238"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100008833"
+      ],
+      "tail_name": [
+        "Disease::MESH:D017682"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100008929"
+      ],
+      "tail_name": [
+        "Disease::MESH:D006331"
+      ]
+    }
+  ],
+  "GNBR::G::Gene:Disease": [
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Disease::MESH:D000236"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Disease::MESH:D010190"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Disease::MESH:D019337"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100006041"
+      ],
+      "tail_name": [
+        "Disease::MESH:D013274"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100008732"
+      ],
+      "tail_name": [
+        "Disease::MESH:C566844"
+      ]
+    }
+  ],
+  "GNBR::D::Gene:Disease": [
+    {
+      "head_name": [
+        "Gene::100008685"
+      ],
+      "tail_name": [
+        "Disease::MESH:D055959"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100008899"
+      ],
+      "tail_name": [
+        "Disease::MESH:D001929"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100009088"
+      ],
+      "tail_name": [
+        "Disease::MESH:D000544"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100009146"
+      ],
+      "tail_name": [
+        "Disease::MESH:D001260"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100049001"
+      ],
+      "tail_name": [
+        "Disease::MESH:D001249"
+      ]
+    }
+  ],
+  "GNBR::X::Gene:Disease": [
+    {
+      "head_name": [
+        "Gene::100009110"
+      ],
+      "tail_name": [
+        "Disease::MESH:D050197"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100009115"
+      ],
+      "tail_name": [
+        "Disease::MESH:D050197"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100033639"
+      ],
+      "tail_name": [
+        "Disease::MESH:D000860"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100033819"
+      ],
+      "tail_name": [
+        "Disease::MESH:D013274"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100048912"
+      ],
+      "tail_name": [
+        "Disease::MESH:D005910"
+      ]
+    }
+  ],
+  "GNBR::Ud::Gene:Disease": [
+    {
+      "head_name": [
+        "Gene::100052414"
+      ],
+      "tail_name": [
+        "Disease::MESH:D007249"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100302276"
+      ],
+      "tail_name": [
+        "Disease::MESH:D001943"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100316868"
+      ],
+      "tail_name": [
+        "Disease::MESH:D008113"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100344271"
+      ],
+      "tail_name": [
+        "Disease::MESH:D017544"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100506365"
+      ],
+      "tail_name": [
+        "Disease::MESH:D002292"
+      ]
+    }
+  ],
+  "GNBR::V+::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Gene::1543"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Gene::1548"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Gene::1557"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Gene::1559"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Gene::1565"
+      ]
+    }
+  ],
+  "GNBR::Q::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Gene::1544"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::4072"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::4313"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::650"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::6591"
+      ]
+    }
+  ],
+  "GNBR::Rg::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::100"
+      ],
+      "tail_name": [
+        "Gene::1803"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::1956"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::200933"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::2335"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::50937"
+      ]
+    }
+  ],
+  "GNBR::B::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::1500"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::460"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::5770"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10000"
+      ],
+      "tail_name": [
+        "Gene::574442"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10000"
+      ],
+      "tail_name": [
+        "Gene::7799"
+      ]
+    }
+  ],
+  "GNBR::I::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::3091"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::3569"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::6935"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10000"
+      ],
+      "tail_name": [
+        "Gene::27161"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100008668"
+      ],
+      "tail_name": [
+        "Gene::100009102"
+      ]
+    }
+  ],
+  "GNBR::E+::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::100008602"
+      ],
+      "tail_name": [
+        "Gene::100008990"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100008638"
+      ],
+      "tail_name": [
+        "Gene::100008645"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100008645"
+      ],
+      "tail_name": [
+        "Gene::100008638"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100008701"
+      ],
+      "tail_name": [
+        "Gene::100008990"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100008727"
+      ],
+      "tail_name": [
+        "Gene::100351309"
+      ]
+    }
+  ],
+  "GNBR::H::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::100008899"
+      ],
+      "tail_name": [
+        "Gene::100009579"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100009162"
+      ],
+      "tail_name": [
+        "Gene::100009194"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100009194"
+      ],
+      "tail_name": [
+        "Gene::100009162"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100009349"
+      ],
+      "tail_name": [
+        "Gene::100337873"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100009579"
+      ],
+      "tail_name": [
+        "Gene::100008899"
+      ]
+    }
+  ],
+  "GNBR::W::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::100009046"
+      ],
+      "tail_name": [
+        "Gene::100009394"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100009394"
+      ],
+      "tail_name": [
+        "Gene::100009046"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100294562"
+      ],
+      "tail_name": [
+        "Gene::443529"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100314015"
+      ],
+      "tail_name": [
+        "Gene::84010"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100314017"
+      ],
+      "tail_name": [
+        "Gene::56718"
+      ]
+    }
+  ],
+  "GNBR::E::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::100009053"
+      ],
+      "tail_name": [
+        "Gene::100009394"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100038882"
+      ],
+      "tail_name": [
+        "Gene::16176"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100064969"
+      ],
+      "tail_name": [
+        "Gene::100034237"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100124700"
+      ],
+      "tail_name": [
+        "Gene::11197"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100124700"
+      ],
+      "tail_name": [
+        "Gene::407006"
+      ]
+    }
+  ],
+  "GNBR::in_tax::Gene:Tax": [
+    {
+      "head_name": [
+        "Gene::12504"
+      ],
+      "tail_name": [
+        "Tax::10090"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::24599"
+      ],
+      "tail_name": [
+        "Tax::10116"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::24835"
+      ],
+      "tail_name": [
+        "Tax::10116"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::25716"
+      ],
+      "tail_name": [
+        "Tax::10116"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::309165"
+      ],
+      "tail_name": [
+        "Tax::10116"
+      ]
+    }
+  ],
+  "Hetionet::GpBP::Gene:Biological Process": [
+    {
+      "head_name": [
+        "Gene::9021"
+      ],
+      "tail_name": [
+        "Biological Process::GO:0071357"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::51676"
+      ],
+      "tail_name": [
+        "Biological Process::GO:0098780"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::19"
+      ],
+      "tail_name": [
+        "Biological Process::GO:0055088"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3176"
+      ],
+      "tail_name": [
+        "Biological Process::GO:0010243"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3039"
+      ],
+      "tail_name": [
+        "Biological Process::GO:0006898"
+      ]
+    }
+  ],
+  "Hetionet::GiG::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::801"
+      ],
+      "tail_name": [
+        "Gene::7428"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5987"
+      ],
+      "tail_name": [
+        "Gene::9412"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5747"
+      ],
+      "tail_name": [
+        "Gene::79738"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3725"
+      ],
+      "tail_name": [
+        "Gene::10514"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10014"
+      ],
+      "tail_name": [
+        "Gene::55844"
+      ]
+    }
+  ],
+  "Hetionet::CrC::Compound:Compound": [
+    {
+      "head_name": [
+        "Compound::DB01069"
+      ],
+      "tail_name": [
+        "Compound::DB00777"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01103"
+      ],
+      "tail_name": [
+        "Compound::DB00613"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01231"
+      ],
+      "tail_name": [
+        "Compound::DB00209"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01327"
+      ],
+      "tail_name": [
+        "Compound::DB01112"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00257"
+      ],
+      "tail_name": [
+        "Compound::DB04794"
+      ]
+    }
+  ],
+  "Hetionet::DdG::Disease:Gene": [
+    {
+      "head_name": [
+        "Disease::MESH:D000506"
+      ],
+      "tail_name": [
+        "Gene::26059"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D001471"
+      ],
+      "tail_name": [
+        "Gene::10651"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D012559"
+      ],
+      "tail_name": [
+        "Gene::64223"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D029424"
+      ],
+      "tail_name": [
+        "Gene::345930"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D012559"
+      ],
+      "tail_name": [
+        "Gene::137797"
+      ]
+    }
+  ],
+  "Hetionet::DpS::Disease:Symptom": [
+    {
+      "head_name": [
+        "Disease::MESH:D017544"
+      ],
+      "tail_name": [
+        "Symptom::D007383"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D009373"
+      ],
+      "tail_name": [
+        "Symptom::D021501"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D001172"
+      ],
+      "tail_name": [
+        "Symptom::D010146"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D001932"
+      ],
+      "tail_name": [
+        "Symptom::D013064"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D008175"
+      ],
+      "tail_name": [
+        "Symptom::D003248"
+      ]
+    }
+  ],
+  "Hetionet::DlA::Disease:Anatomy": [
+    {
+      "head_name": [
+        "Disease::MESH:D015209"
+      ],
+      "tail_name": [
+        "Anatomy::UBERON:0002110"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D024821"
+      ],
+      "tail_name": [
+        "Anatomy::UBERON:0001980"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D006258"
+      ],
+      "tail_name": [
+        "Anatomy::UBERON:0001760"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D018204"
+      ],
+      "tail_name": [
+        "Anatomy::UBERON:0002360"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D008180"
+      ],
+      "tail_name": [
+        "Anatomy::UBERON:0002389"
+      ]
+    }
+  ],
+  "Hetionet::CtD::Compound:Disease": [
+    {
+      "head_name": [
+        "Compound::DB00997"
+      ],
+      "tail_name": [
+        "Disease::DOID:363"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00206"
+      ],
+      "tail_name": [
+        "Disease::DOID:10763"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00960"
+      ],
+      "tail_name": [
+        "Disease::DOID:10763"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00665"
+      ],
+      "tail_name": [
+        "Disease::DOID:10283"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00290"
+      ],
+      "tail_name": [
+        "Disease::DOID:2998"
+      ]
+    }
+  ],
+  "Hetionet::CbG::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::DB00514"
+      ],
+      "tail_name": [
+        "Gene::1136"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00686"
+      ],
+      "tail_name": [
+        "Gene::2246"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00786"
+      ],
+      "tail_name": [
+        "Gene::4317"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01209"
+      ],
+      "tail_name": [
+        "Gene::4988"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01588"
+      ],
+      "tail_name": [
+        "Gene::2560"
+      ]
+    }
+  ],
+  "Hetionet::CuG::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::DB01179"
+      ],
+      "tail_name": [
+        "Gene::6722"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB04573"
+      ],
+      "tail_name": [
+        "Gene::55958"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01222"
+      ],
+      "tail_name": [
+        "Gene::1831"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB08912"
+      ],
+      "tail_name": [
+        "Gene::26959"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00755"
+      ],
+      "tail_name": [
+        "Gene::4864"
+      ]
+    }
+  ],
+  "Hetionet::DrD::Disease:Disease": [
+    {
+      "head_name": [
+        "Disease::MESH:D009373"
+      ],
+      "tail_name": [
+        "Disease::DOID:11934"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D015179"
+      ],
+      "tail_name": [
+        "Disease::DOID:3571"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D007680"
+      ],
+      "tail_name": [
+        "Disease::DOID:4045"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D005185"
+      ],
+      "tail_name": [
+        "Disease::DOID:13223"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D001859"
+      ],
+      "tail_name": [
+        "Disease::DOID:10283"
+      ]
+    }
+  ],
+  "Hetionet::DaG::Disease:Gene": [
+    {
+      "head_name": [
+        "Disease::MESH:D007680"
+      ],
+      "tail_name": [
+        "Gene::3439"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D008545"
+      ],
+      "tail_name": [
+        "Gene::1462"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D006973"
+      ],
+      "tail_name": [
+        "Gene::1394"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D010051"
+      ],
+      "tail_name": [
+        "Gene::4313"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D001321"
+      ],
+      "tail_name": [
+        "Gene::5021"
+      ]
+    }
+  ],
+  "Hetionet::CpD::Compound:Disease": [
+    {
+      "head_name": [
+        "Compound::DB01175"
+      ],
+      "tail_name": [
+        "Disease::DOID:3312"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00321"
+      ],
+      "tail_name": [
+        "Disease::DOID:7148"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00176"
+      ],
+      "tail_name": [
+        "Disease::DOID:594"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01037"
+      ],
+      "tail_name": [
+        "Disease::DOID:10652"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00945"
+      ],
+      "tail_name": [
+        "Disease::DOID:9074"
+      ]
+    }
+  ],
+  "Hetionet::AdG::Anatomy:Gene": [
+    {
+      "head_name": [
+        "Anatomy::UBERON:0002082"
+      ],
+      "tail_name": [
+        "Gene::1106"
+      ]
+    },
+    {
+      "head_name": [
+        "Anatomy::UBERON:0002185"
+      ],
+      "tail_name": [
+        "Gene::2891"
+      ]
+    },
+    {
+      "head_name": [
+        "Anatomy::UBERON:0002240"
+      ],
+      "tail_name": [
+        "Gene::2733"
+      ]
+    },
+    {
+      "head_name": [
+        "Anatomy::UBERON:0000955"
+      ],
+      "tail_name": [
+        "Gene::3270"
+      ]
+    },
+    {
+      "head_name": [
+        "Anatomy::UBERON:0000996"
+      ],
+      "tail_name": [
+        "Gene::80303"
+      ]
+    }
+  ],
+  "Hetionet::AuG::Anatomy:Gene": [
+    {
+      "head_name": [
+        "Anatomy::UBERON:0000178"
+      ],
+      "tail_name": [
+        "Gene::9489"
+      ]
+    },
+    {
+      "head_name": [
+        "Anatomy::UBERON:0002369"
+      ],
+      "tail_name": [
+        "Gene::728577"
+      ]
+    },
+    {
+      "head_name": [
+        "Anatomy::UBERON:0001013"
+      ],
+      "tail_name": [
+        "Gene::25849"
+      ]
+    },
+    {
+      "head_name": [
+        "Anatomy::UBERON:0001896"
+      ],
+      "tail_name": [
+        "Gene::221545"
+      ]
+    },
+    {
+      "head_name": [
+        "Anatomy::UBERON:0002030"
+      ],
+      "tail_name": [
+        "Gene::10134"
+      ]
+    }
+  ],
+  "Hetionet::GcG::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::55272"
+      ],
+      "tail_name": [
+        "Gene::504189"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::8772"
+      ],
+      "tail_name": [
+        "Gene::54964"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::388630"
+      ],
+      "tail_name": [
+        "Gene::79192"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5956"
+      ],
+      "tail_name": [
+        "Gene::84287"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10178"
+      ],
+      "tail_name": [
+        "Gene::2281"
+      ]
+    }
+  ],
+  "Hetionet::GpMF::Gene:Molecular Function": [
+    {
+      "head_name": [
+        "Gene::286257"
+      ],
+      "tail_name": [
+        "Molecular Function::GO:0042803"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10419"
+      ],
+      "tail_name": [
+        "Molecular Function::GO:0016274"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::4948"
+      ],
+      "tail_name": [
+        "Molecular Function::GO:0015179"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::80243"
+      ],
+      "tail_name": [
+        "Molecular Function::GO:0005085"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::7155"
+      ],
+      "tail_name": [
+        "Molecular Function::GO:0016887"
+      ]
+    }
+  ],
+  "Hetionet::PCiC::Pharmacologic Class:Compound": [
+    {
+      "head_name": [
+        "Pharmacologic Class::N0000175732"
+      ],
+      "tail_name": [
+        "Compound::DB00728"
+      ]
+    },
+    {
+      "head_name": [
+        "Pharmacologic Class::N0000185503"
+      ],
+      "tail_name": [
+        "Compound::DB05521"
+      ]
+    },
+    {
+      "head_name": [
+        "Pharmacologic Class::N0000191267"
+      ],
+      "tail_name": [
+        "Compound::DB00252"
+      ]
+    },
+    {
+      "head_name": [
+        "Pharmacologic Class::N0000181819"
+      ],
+      "tail_name": [
+        "Compound::DB00514"
+      ]
+    },
+    {
+      "head_name": [
+        "Pharmacologic Class::N0000175450"
+      ],
+      "tail_name": [
+        "Compound::DB00443"
+      ]
+    }
+  ],
+  "Hetionet::GpCC::Gene:Cellular Component": [
+    {
+      "head_name": [
+        "Gene::999"
+      ],
+      "tail_name": [
+        "Cellular Component::GO:0005913"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::57565"
+      ],
+      "tail_name": [
+        "Cellular Component::GO:0043025"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::23093"
+      ],
+      "tail_name": [
+        "Cellular Component::GO:0005874"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3320"
+      ],
+      "tail_name": [
+        "Cellular Component::GO:0031253"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::8852"
+      ],
+      "tail_name": [
+        "Cellular Component::GO:0035686"
+      ]
+    }
+  ],
+  "Hetionet::Gr>G::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::56647"
+      ],
+      "tail_name": [
+        "Gene::6596"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::8607"
+      ],
+      "tail_name": [
+        "Gene::11065"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5927"
+      ],
+      "tail_name": [
+        "Gene::8407"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::6233"
+      ],
+      "tail_name": [
+        "Gene::5909"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::25793"
+      ],
+      "tail_name": [
+        "Gene::2954"
+      ]
+    }
+  ],
+  "Hetionet::CdG::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::DB00970"
+      ],
+      "tail_name": [
+        "Gene::64121"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01034"
+      ],
+      "tail_name": [
+        "Gene::10362"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00864"
+      ],
+      "tail_name": [
+        "Gene::11065"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01623"
+      ],
+      "tail_name": [
+        "Gene::5982"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB01177"
+      ],
+      "tail_name": [
+        "Gene::6839"
+      ]
+    }
+  ],
+  "Hetionet::DuG::Disease:Gene": [
+    {
+      "head_name": [
+        "Disease::MESH:D008175"
+      ],
+      "tail_name": [
+        "Gene::682"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D008288"
+      ],
+      "tail_name": [
+        "Gene::3717"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D008175"
+      ],
+      "tail_name": [
+        "Gene::1830"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D009765"
+      ],
+      "tail_name": [
+        "Gene::5154"
+      ]
+    },
+    {
+      "head_name": [
+        "Disease::MESH:D008288"
+      ],
+      "tail_name": [
+        "Gene::79413"
+      ]
+    }
+  ],
+  "Hetionet::GpPW::Gene:Pathway": [
+    {
+      "head_name": [
+        "Gene::701"
+      ],
+      "tail_name": [
+        "Pathway::PC7_6941"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1636"
+      ],
+      "tail_name": [
+        "Pathway::PC7_5330"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::84335"
+      ],
+      "tail_name": [
+        "Pathway::PC7_6994"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::9542"
+      ],
+      "tail_name": [
+        "Pathway::PC7_2926"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::7471"
+      ],
+      "tail_name": [
+        "Pathway::WP560_r83868"
+      ]
+    }
+  ],
+  "Hetionet::CcSE::Compound:Side Effect": [
+    {
+      "head_name": [
+        "Compound::DB00448"
+      ],
+      "tail_name": [
+        "Side Effect::C0032584"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00575"
+      ],
+      "tail_name": [
+        "Side Effect::C0424024"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00734"
+      ],
+      "tail_name": [
+        "Side Effect::C0235309"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB06817"
+      ],
+      "tail_name": [
+        "Side Effect::C0014724"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00448"
+      ],
+      "tail_name": [
+        "Side Effect::C0001824"
+      ]
+    }
+  ],
+  "Hetionet::AeG::Anatomy:Gene": [
+    {
+      "head_name": [
+        "Anatomy::UBERON:0000992"
+      ],
+      "tail_name": [
+        "Gene::9816"
+      ]
+    },
+    {
+      "head_name": [
+        "Anatomy::UBERON:0002450"
+      ],
+      "tail_name": [
+        "Gene::55093"
+      ]
+    },
+    {
+      "head_name": [
+        "Anatomy::UBERON:0000474"
+      ],
+      "tail_name": [
+        "Gene::4824"
+      ]
+    },
+    {
+      "head_name": [
+        "Anatomy::UBERON:0002369"
+      ],
+      "tail_name": [
+        "Gene::10098"
+      ]
+    },
+    {
+      "head_name": [
+        "Anatomy::UBERON:0002349"
+      ],
+      "tail_name": [
+        "Gene::80303"
+      ]
+    }
+  ],
+  "INTACT::PHYSICAL ASSOCIATION::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::CHEMBL10332"
+      ],
+      "tail_name": [
+        "Gene::150"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEMBL1086580"
+      ],
+      "tail_name": [
+        "Gene::10038"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEMBL1086580"
+      ],
+      "tail_name": [
+        "Gene::10534"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEMBL1086580"
+      ],
+      "tail_name": [
+        "Gene::11198"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEMBL1086580"
+      ],
+      "tail_name": [
+        "Gene::142"
+      ]
+    }
+  ],
+  "INTACT::DIRECT INTERACTION::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::CHEMBL1086580"
+      ],
+      "tail_name": [
+        "Gene::142"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEMBL1086580"
+      ],
+      "tail_name": [
+        "Gene::80351"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEMBL1086580"
+      ],
+      "tail_name": [
+        "Gene::8658"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00118"
+      ],
+      "tail_name": [
+        "Gene::3028"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::DB00118"
+      ],
+      "tail_name": [
+        "Gene::54931"
+      ]
+    }
+  ],
+  "INTACT::ASSOCIATION::Compound:Gene": [
+    {
+      "head_name": [
+        "Compound::CHEMBL1094973"
+      ],
+      "tail_name": [
+        "Gene::1977"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEMBL1094973"
+      ],
+      "tail_name": [
+        "Gene::1978"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEMBL1094973"
+      ],
+      "tail_name": [
+        "Gene::1981"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEMBL1094973"
+      ],
+      "tail_name": [
+        "Gene::22916"
+      ]
+    },
+    {
+      "head_name": [
+        "Compound::CHEMBL1094973"
+      ],
+      "tail_name": [
+        "Gene::23191"
+      ]
+    }
+  ],
+  "INTACT::ASSOCIATION::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::"
+      ],
+      "tail_name": [
+        "Gene::144811"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::"
+      ],
+      "tail_name": [
+        "Gene::158747"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::"
+      ],
+      "tail_name": [
+        "Gene::26985"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::"
+      ],
+      "tail_name": [
+        "Gene::288"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Gene::25818"
+      ]
+    }
+  ],
+  "INTACT::PHYSICAL ASSOCIATION::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::"
+      ],
+      "tail_name": [
+        "Gene::2885"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::"
+      ],
+      "tail_name": [
+        "Gene::4690"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::"
+      ],
+      "tail_name": [
+        "Gene::6714"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1"
+      ],
+      "tail_name": [
+        "Gene::1026"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1"
+      ],
+      "tail_name": [
+        "Gene::10549"
+      ]
+    }
+  ],
+  "INTACT::COLOCALIZATION::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::10"
+      ],
+      "tail_name": [
+        "Gene::5888"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10006"
+      ],
+      "tail_name": [
+        "Gene::10163"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10013"
+      ],
+      "tail_name": [
+        "Gene::156"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10013"
+      ],
+      "tail_name": [
+        "Gene::1950"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10013"
+      ],
+      "tail_name": [
+        "Gene::2017"
+      ]
+    }
+  ],
+  "INTACT::DEPHOSPHORYLATION REACTION::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::26191"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::5777"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::5778"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::5787"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1000"
+      ],
+      "tail_name": [
+        "Gene::5788"
+      ]
+    }
+  ],
+  "INTACT::CLEAVAGE REACTION::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::10000"
+      ],
+      "tail_name": [
+        "Gene::836"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10208"
+      ],
+      "tail_name": [
+        "Gene::6612"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10208"
+      ],
+      "tail_name": [
+        "Gene::7341"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10728"
+      ],
+      "tail_name": [
+        "Gene::836"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10728"
+      ],
+      "tail_name": [
+        "Gene::840"
+      ]
+    }
+  ],
+  "INTACT::DIRECT INTERACTION::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::10006"
+      ],
+      "tail_name": [
+        "Gene::1398"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10006"
+      ],
+      "tail_name": [
+        "Gene::2241"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10006"
+      ],
+      "tail_name": [
+        "Gene::2534"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10006"
+      ],
+      "tail_name": [
+        "Gene::27"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10006"
+      ],
+      "tail_name": [
+        "Gene::2885"
+      ]
+    }
+  ],
+  "INTACT::PHOSPHORYLATION REACTION::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::10013"
+      ],
+      "tail_name": [
+        "Gene::1956"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10015"
+      ],
+      "tail_name": [
+        "Gene::6714"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::100506658"
+      ],
+      "tail_name": [
+        "Gene::1454"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10117"
+      ],
+      "tail_name": [
+        "Gene::54757"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10117"
+      ],
+      "tail_name": [
+        "Gene::56975"
+      ]
+    }
+  ],
+  "INTACT::ADP RIBOSYLATION REACTION::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::10038"
+      ],
+      "tail_name": [
+        "Gene::11014"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10038"
+      ],
+      "tail_name": [
+        "Gene::130074"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10038"
+      ],
+      "tail_name": [
+        "Gene::162681"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10038"
+      ],
+      "tail_name": [
+        "Gene::203260"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10038"
+      ],
+      "tail_name": [
+        "Gene::2287"
+      ]
+    }
+  ],
+  "INTACT::UBIQUITINATION REACTION::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::10049"
+      ],
+      "tail_name": [
+        "Gene::7317"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10049"
+      ],
+      "tail_name": [
+        "Gene::7334"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10049"
+      ],
+      "tail_name": [
+        "Gene::7335"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10075"
+      ],
+      "tail_name": [
+        "Gene::4170"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::10133"
+      ],
+      "tail_name": [
+        "Gene::57531"
+      ]
+    }
+  ],
+  "INTACT::PROTEIN CLEAVAGE::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::11085"
+      ],
+      "tail_name": [
+        "Gene::1509"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::11093"
+      ],
+      "tail_name": [
+        "Gene::7450"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::11096"
+      ],
+      "tail_name": [
+        "Gene::7078"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::11173"
+      ],
+      "tail_name": [
+        "Gene::2"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1282"
+      ],
+      "tail_name": [
+        "Gene::5653"
+      ]
+    }
+  ],
+  "STRING::REACTION::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::22888"
+      ],
+      "tail_name": [
+        "Gene::10324"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::23381"
+      ],
+      "tail_name": [
+        "Gene::6129"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::9146"
+      ],
+      "tail_name": [
+        "Gene::867"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::9870"
+      ],
+      "tail_name": [
+        "Gene::84676"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::353091"
+      ],
+      "tail_name": [
+        "Gene::2215"
+      ]
+    }
+  ],
+  "STRING::CATALYSIS::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::9735"
+      ],
+      "tail_name": [
+        "Gene::79023"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::8924"
+      ],
+      "tail_name": [
+        "Gene::8452"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::719"
+      ],
+      "tail_name": [
+        "Gene::9568"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::55168"
+      ],
+      "tail_name": [
+        "Gene::54948"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::22794"
+      ],
+      "tail_name": [
+        "Gene::6158"
+      ]
+    }
+  ],
+  "STRING::ACTIVATION::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::390064"
+      ],
+      "tail_name": [
+        "Gene::132112"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::51764"
+      ],
+      "tail_name": [
+        "Gene::341152"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1401"
+      ],
+      "tail_name": [
+        "Gene::714"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::51586"
+      ],
+      "tail_name": [
+        "Gene::2167"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::64108"
+      ],
+      "tail_name": [
+        "Gene::26735"
+      ]
+    }
+  ],
+  "STRING::INHIBITION::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::7314"
+      ],
+      "tail_name": [
+        "Gene::11140"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::403253"
+      ],
+      "tail_name": [
+        "Gene::156"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1454"
+      ],
+      "tail_name": [
+        "Gene::10413"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::3449"
+      ],
+      "tail_name": [
+        "Gene::3440"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::25847"
+      ],
+      "tail_name": [
+        "Gene::1017"
+      ]
+    }
+  ],
+  "STRING::OTHER::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::84516"
+      ],
+      "tail_name": [
+        "Gene::375"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::8559"
+      ],
+      "tail_name": [
+        "Gene::10291"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::129880"
+      ],
+      "tail_name": [
+        "Gene::51098"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::6387"
+      ],
+      "tail_name": [
+        "Gene::4851"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::9563"
+      ],
+      "tail_name": [
+        "Gene::2746"
+      ]
+    }
+  ],
+  "STRING::BINDING::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::2771"
+      ],
+      "tail_name": [
+        "Gene::108"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::80176"
+      ],
+      "tail_name": [
+        "Gene::51397"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::6654"
+      ],
+      "tail_name": [
+        "Gene::5781"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5048"
+      ],
+      "tail_name": [
+        "Gene::55166"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5316"
+      ],
+      "tail_name": [
+        "Gene::54145"
+      ]
+    }
+  ],
+  "STRING::PTMOD::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::11035"
+      ],
+      "tail_name": [
+        "Gene::817"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::156"
+      ],
+      "tail_name": [
+        "Gene::143502"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5524"
+      ],
+      "tail_name": [
+        "Gene::208"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::2268"
+      ],
+      "tail_name": [
+        "Gene::1794"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5595"
+      ],
+      "tail_name": [
+        "Gene::5600"
+      ]
+    }
+  ],
+  "STRING::EXPRESSION::Gene:Gene": [
+    {
+      "head_name": [
+        "Gene::4609"
+      ],
+      "tail_name": [
+        "Gene::7157"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::1958"
+      ],
+      "tail_name": [
+        "Gene::2796"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::5728"
+      ],
+      "tail_name": [
+        "Gene::367"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::567"
+      ],
+      "tail_name": [
+        "Gene::3105"
+      ]
+    },
+    {
+      "head_name": [
+        "Gene::9021"
+      ],
+      "tail_name": [
+        "Gene::6774"
+      ]
+    }
+  ]
+}

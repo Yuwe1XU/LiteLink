@@ -1,0 +1,107 @@
+DGIDB::ACTIVATOR::Gene:Compound	DGIDB::ACTIVATOR::Gene:Compound
+DGIDB::AGONIST::Gene:Compound	DGIDB::AGONIST::Gene:Compound
+DGIDB::ALLOSTERIC MODULATOR::Gene:Compound	DGIDB::ALLOSTERIC MODULATOR::Gene:Compound
+DGIDB::ANTAGONIST::Gene:Compound	DGIDB::ANTAGONIST::Gene:Compound
+DGIDB::ANTIBODY::Gene:Compound	DGIDB::ANTIBODY::Gene:Compound
+DGIDB::BINDER::Gene:Compound	DGIDB::BINDER::Gene:Compound
+DGIDB::BLOCKER::Gene:Compound	DGIDB::BLOCKER::Gene:Compound
+DGIDB::CHANNEL BLOCKER::Gene:Compound	DGIDB::CHANNEL BLOCKER::Gene:Compound
+DGIDB::INHIBITOR::Gene:Compound	DGIDB::INHIBITOR::Gene:Compound
+DGIDB::MODULATOR::Gene:Compound	DGIDB::MODULATOR::Gene:Compound
+DGIDB::OTHER::Gene:Compound	DGIDB::OTHER::Gene:Compound
+DGIDB::PARTIAL AGONIST::Gene:Compound	DGIDB::PARTIAL AGONIST::Gene:Compound
+DGIDB::POSITIVE ALLOSTERIC MODULATOR::Gene:Compound	DGIDB::POSITIVE ALLOSTERIC MODULATOR::Gene:Compound
+DRUGBANK::carrier::Compound:Gene	DRUGBANK::carrier::Compound:Gene
+DRUGBANK::ddi-interactor-in::Compound:Compound	DRUGBANK::ddi-interactor-in::Compound:Compound
+DRUGBANK::enzyme::Compound:Gene	DRUGBANK::enzyme::Compound:Gene
+DRUGBANK::target::Compound:Gene	DRUGBANK::target::Compound:Gene
+DRUGBANK::treats::Compound:Disease	DRUGBANK::treats::Compound:Disease
+DRUGBANK::x-atc::Compound:Atc	DRUGBANK::x-atc::Compound:Atc
+GNBR::A+::Compound:Gene	GNBR::A+::Compound:Gene
+GNBR::A-::Compound:Gene	GNBR::A-::Compound:Gene
+GNBR::B::Compound:Gene	GNBR::B::Compound:Gene
+GNBR::B::Gene:Gene	GNBR::B::Gene:Gene
+GNBR::C::Compound:Disease	GNBR::C::Compound:Disease
+GNBR::D::Gene:Disease	GNBR::D::Gene:Disease
+GNBR::E+::Compound:Gene	GNBR::E+::Compound:Gene
+GNBR::E+::Gene:Gene	GNBR::E+::Gene:Gene
+GNBR::E-::Compound:Gene	GNBR::E-::Compound:Gene
+GNBR::E::Compound:Gene	GNBR::E::Compound:Gene
+GNBR::E::Gene:Gene	GNBR::E::Gene:Gene
+GNBR::G::Gene:Disease	GNBR::G::Gene:Disease
+GNBR::H::Gene:Gene	GNBR::H::Gene:Gene
+GNBR::I::Gene:Gene	GNBR::I::Gene:Gene
+GNBR::J::Compound:Disease	GNBR::J::Compound:Disease
+GNBR::J::Gene:Disease	GNBR::J::Gene:Disease
+GNBR::K::Compound:Gene	GNBR::K::Compound:Gene
+GNBR::L::Gene:Disease	GNBR::L::Gene:Disease
+GNBR::Md::Gene:Disease	GNBR::Md::Gene:Disease
+GNBR::Mp::Compound:Disease	GNBR::Mp::Compound:Disease
+GNBR::N::Compound:Gene	GNBR::N::Compound:Gene
+GNBR::O::Compound:Gene	GNBR::O::Compound:Gene
+GNBR::Pa::Compound:Disease	GNBR::Pa::Compound:Disease
+GNBR::Pr::Compound:Disease	GNBR::Pr::Compound:Disease
+GNBR::Q::Gene:Gene	GNBR::Q::Gene:Gene
+GNBR::Rg::Gene:Gene	GNBR::Rg::Gene:Gene
+GNBR::Sa::Compound:Disease	GNBR::Sa::Compound:Disease
+GNBR::T::Compound:Disease	GNBR::T::Compound:Disease
+GNBR::Te::Gene:Disease	GNBR::Te::Gene:Disease
+GNBR::U::Gene:Disease	GNBR::U::Gene:Disease
+GNBR::Ud::Gene:Disease	GNBR::Ud::Gene:Disease
+GNBR::V+::Gene:Gene	GNBR::V+::Gene:Gene
+GNBR::W::Gene:Gene	GNBR::W::Gene:Gene
+GNBR::X::Gene:Disease	GNBR::X::Gene:Disease
+GNBR::Y::Gene:Disease	GNBR::Y::Gene:Disease
+GNBR::Z::Compound:Gene	GNBR::Z::Compound:Gene
+GNBR::in_tax::Gene:Tax	GNBR::in_tax::Gene:Tax
+Hetionet::AdG::Anatomy:Gene	Hetionet::AdG::Anatomy:Gene
+Hetionet::AeG::Anatomy:Gene	Hetionet::AeG::Anatomy:Gene
+Hetionet::AuG::Anatomy:Gene	Hetionet::AuG::Anatomy:Gene
+Hetionet::CbG::Compound:Gene	Hetionet::CbG::Compound:Gene
+Hetionet::CcSE::Compound:Side Effect	Hetionet::CcSE::Compound:Side Effect
+Hetionet::CdG::Compound:Gene	Hetionet::CdG::Compound:Gene
+Hetionet::CpD::Compound:Disease	Hetionet::CpD::Compound:Disease
+Hetionet::CrC::Compound:Compound	Hetionet::CrC::Compound:Compound
+Hetionet::CtD::Compound:Disease	Hetionet::CtD::Compound:Disease
+Hetionet::CuG::Compound:Gene	Hetionet::CuG::Compound:Gene
+Hetionet::DaG::Disease:Gene	Hetionet::DaG::Disease:Gene
+Hetionet::DdG::Disease:Gene	Hetionet::DdG::Disease:Gene
+Hetionet::DlA::Disease:Anatomy	Hetionet::DlA::Disease:Anatomy
+Hetionet::DpS::Disease:Symptom	Hetionet::DpS::Disease:Symptom
+Hetionet::DrD::Disease:Disease	Hetionet::DrD::Disease:Disease
+Hetionet::DuG::Disease:Gene	Hetionet::DuG::Disease:Gene
+Hetionet::GcG::Gene:Gene	Hetionet::GcG::Gene:Gene
+Hetionet::GiG::Gene:Gene	Hetionet::GiG::Gene:Gene
+Hetionet::GpBP::Gene:Biological Process	Hetionet::GpBP::Gene:Biological Process
+Hetionet::GpCC::Gene:Cellular Component	Hetionet::GpCC::Gene:Cellular Component
+Hetionet::GpMF::Gene:Molecular Function	Hetionet::GpMF::Gene:Molecular Function
+Hetionet::GpPW::Gene:Pathway	Hetionet::GpPW::Gene:Pathway
+Hetionet::Gr>G::Gene:Gene	Hetionet::Gr>G::Gene:Gene
+Hetionet::PCiC::Pharmacologic Class:Compound	Hetionet::PCiC::Pharmacologic Class:Compound
+INTACT::ADP RIBOSYLATION REACTION::Gene:Gene	INTACT::ADP RIBOSYLATION REACTION::Gene:Gene
+INTACT::ASSOCIATION::Compound:Gene	INTACT::ASSOCIATION::Compound:Gene
+INTACT::ASSOCIATION::Gene:Gene	INTACT::ASSOCIATION::Gene:Gene
+INTACT::CLEAVAGE REACTION::Gene:Gene	INTACT::CLEAVAGE REACTION::Gene:Gene
+INTACT::COLOCALIZATION::Gene:Gene	INTACT::COLOCALIZATION::Gene:Gene
+INTACT::DEPHOSPHORYLATION REACTION::Gene:Gene	INTACT::DEPHOSPHORYLATION REACTION::Gene:Gene
+INTACT::DIRECT INTERACTION::Compound:Gene	INTACT::DIRECT INTERACTION::Compound:Gene
+INTACT::DIRECT INTERACTION::Gene:Gene	INTACT::DIRECT INTERACTION::Gene:Gene
+INTACT::PHOSPHORYLATION REACTION::Gene:Gene	INTACT::PHOSPHORYLATION REACTION::Gene:Gene
+INTACT::PHYSICAL ASSOCIATION::Compound:Gene	INTACT::PHYSICAL ASSOCIATION::Compound:Gene
+INTACT::PHYSICAL ASSOCIATION::Gene:Gene	INTACT::PHYSICAL ASSOCIATION::Gene:Gene
+INTACT::PROTEIN CLEAVAGE::Gene:Gene	INTACT::PROTEIN CLEAVAGE::Gene:Gene
+INTACT::UBIQUITINATION REACTION::Gene:Gene	INTACT::UBIQUITINATION REACTION::Gene:Gene
+STRING::ACTIVATION::Gene:Gene	STRING::ACTIVATION::Gene:Gene
+STRING::BINDING::Gene:Gene	STRING::BINDING::Gene:Gene
+STRING::CATALYSIS::Gene:Gene	STRING::CATALYSIS::Gene:Gene
+STRING::EXPRESSION::Gene:Gene	STRING::EXPRESSION::Gene:Gene
+STRING::INHIBITION::Gene:Gene	STRING::INHIBITION::Gene:Gene
+STRING::OTHER::Gene:Gene	STRING::OTHER::Gene:Gene
+STRING::PTMOD::Gene:Gene	STRING::PTMOD::Gene:Gene
+STRING::REACTION::Gene:Gene	STRING::REACTION::Gene:Gene
+bioarx::Coronavirus_ass_host_gene::Disease:Gene	bioarx::Coronavirus_ass_host_gene::Disease:Gene
+bioarx::Covid2_acc_host_gene::Disease:Gene	bioarx::Covid2_acc_host_gene::Disease:Gene
+bioarx::DrugHumGen:Compound:Gene	bioarx::DrugHumGen:Compound:Gene
+bioarx::DrugVirGen:Compound:Gene	bioarx::DrugVirGen:Compound:Gene
+bioarx::HumGenHumGen:Gene:Gene	bioarx::HumGenHumGen:Gene:Gene
+bioarx::VirGenHumGen:Gene:Gene	bioarx::VirGenHumGen:Gene:Gene

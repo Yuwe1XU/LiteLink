@@ -1,0 +1,22 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Training outputs
+output/
+results/*.tmp
+
+# Large local data / artifacts
+ingram/
+temp/
+*.pt
+*.pth
+*.whl
+*.zip
+*.tar.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

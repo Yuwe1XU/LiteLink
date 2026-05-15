@@ -1,0 +1,7 @@
+run_tag,dataset,k_shot,llm_model,prompt,enttype,mode,versions,num_rows,mrr_mean,mrr_std,hits10_mean,hits10_std
+ultra_results_quick_litelink_0shot,MedIngram:100,0shot,gpt4,d&e_1,refer,calib_1,v1,1,0.00036425251164473593,0.0,0.0,0.0
+ultra_results_quick_litelink_1shot,MedIngram:100,1shot,gpt4,d&e_1,refer,calib_1,v1,1,0.00042212402331642807,0.0,0.0,0.0
+ultra_results_quick_litelink_3shot,MedIngram:100,3shot,gpt4,d&e_1,refer,calib_1,v1,1,9.084790508495644e-05,0.0,0.0,0.0
+ultra_results_quick_ultra_0shot,MedIngram:100,0shot,noprompt,noprompt,noprompt,calib_1,v1,1,6.0924034187337384e-05,0.0,0.0,0.0
+ultra_results_quick_ultra_1shot,MedIngram:100,1shot,noprompt,noprompt,noprompt,calib_1,v1,1,6.0924019635422155e-05,0.0,0.0,0.0
+ultra_results_quick_ultra_3shot,MedIngram:100,3shot,noprompt,noprompt,noprompt,calib_1,v1,1,6.092401235946454e-05,0.0,0.0,0.0

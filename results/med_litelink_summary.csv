@@ -1,0 +1,10 @@
+run_tag,dataset,k_shot,llm_model,prompt,enttype,mode,versions,num_rows,mrr_mean,mrr_std,hits10_mean,hits10_std
+litelink_full,MedIngram:100,0shot,gpt4,d&e_1,refer,calib_1,"v1,v2,v3",3,0.0014227557694539428,0.0,0.0005000000237487257,0.0
+litelink_full,MedIngram:100,1shot,gpt4,d&e_1,refer,calib_1,"v1,v2,v3",3,0.004003762034699321,0.00038823194674489825,0.006166666901359956,0.0014337209324055246
+litelink_full,MedIngram:100,3shot,gpt4,d&e_1,refer,calib_1,"v1,v2,v3",3,0.004811002562443416,0.00035265028894223145,0.006000000362594922,0.0007071066775755449
+ultra_only,MedIngram:100,0shot,noprompt,noprompt,noprompt,calib_1,"v1,v2,v3",3,0.0029359995387494564,0.0,0.006500000134110451,0.0
+ultra_only,MedIngram:100,1shot,noprompt,noprompt,noprompt,calib_1,"v1,v2,v3",3,0.0029359995387494564,0.0,0.006500000134110451,0.0
+ultra_only,MedIngram:100,3shot,noprompt,noprompt,noprompt,calib_1,"v1,v2,v3",3,0.0029359996939698854,2.1951483599423975e-10,0.006500000134110451,0.0
+ultra_plus_prompt,MedIngram:100,0shot,gpt4,d&e_1,refer,calib_1,"v1,v2,v3",3,0.0014227540232241154,2.4695419049351973e-09,0.0005000000237487257,0.0
+ultra_plus_prompt,MedIngram:100,1shot,gpt4,d&e_1,refer,calib_1,"v1,v2,v3",3,0.001422756079894801,1.451954162824721e-10,0.0005000000237487257,0.0
+ultra_plus_prompt,MedIngram:100,3shot,gpt4,d&e_1,refer,calib_1,"v1,v2,v3",3,0.0014227557694539428,0.0,0.0005000000237487257,0.0
